@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.RDMProyecto" parent="Theme.Material3.DayNight">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/red_metallic_primary</item>
+        <item name="colorPrimaryVariant">@color/red_metallic_dark</item>
+        <item name="colorOnPrimary">@color/white_pure</item>
+
+        <!-- Secondary colors -->
+        <item name="colorSecondary">@color/red_metallic_light</item>
+        <item name="colorSecondaryVariant">@color/red_metallic_accent</item>
+        <item name="colorOnSecondary">@color/white_pure</item>
+
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/black_chido</item>
+        <item name="colorSurface">@color/black_chido</item>
+        <item name="colorOnSurface">@color/white_pure</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/red_metallic_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.RDMProyecto" parent="Base.Theme.RDMProyecto" />
+</resources>

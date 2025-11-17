@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:layout_margin="4dp"
+    android:background="@drawable/mascota_admin_background"
+    android:paddingHorizontal="14dp"
+    android:paddingVertical="8dp"
+    android:elevation="2dp">
+
+    <!-- Información principal de la mascota -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvNombreMascota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre Mascota"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/white_pure"
+            android:letterSpacing="0.01" />
+
+        <TextView
+            android:id="@+id/tvEspecieRaza"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Especie - Raza"
+            android:textSize="12sp"
+            android:textColor="@color/gray_medium"
+            android:layout_marginTop="2dp" />
+
+    </LinearLayout>
+
+    <!-- Badges de edad y peso -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="end">
+
+        <TextView
+            android:id="@+id/tvEdad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0 años"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:background="@drawable/badge_red_metallic_small"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:textColor="@color/white_pure" />
+
+        <TextView
+            android:id="@+id/tvPeso"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0 kg"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:background="@drawable/badge_dark_red_small"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:layout_marginTop="6dp"
+            android:textColor="@color/white_pure" />
+
+    </LinearLayout>
+
+</LinearLayout>

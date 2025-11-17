@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores Rojos Metálicos -->
+    <color name="red_metallic_dark">#8B0000</color>      <!-- Rojo oscuro metálico -->
+    <color name="red_metallic_primary">#B22222</color>   <!-- Rojo metálico principal -->
+    <color name="red_metallic_light">#DC143C</color>     <!-- Rojo metálico claro -->
+    <color name="red_metallic_accent">#FF0000</color>    <!-- Rojo acento brillante -->
+
+    <!-- Colores Neutros -->
+    <color name="black_chido">#1A1A1A</color>            <!-- Negro elegante -->
+    <color name="white_pure">#FFFFFF</color>             <!-- Blanco puro -->
+    <color name="gray_light">#F5F5F5</color>             <!-- Gris claro para fondos -->
+    <color name="gray_medium">#E0E0E0</color>            <!-- Gris medio para bordes -->
+    <color name="gray_dark">#424242</color>              <!-- Gris oscuro para texto secundario -->
+
+    <!-- Estados -->
+    <color name="red_metallic_pressed">#7A0000</color>   <!-- Rojo presionado -->
+    <color name="red_metallic_disabled">#CC9999</color>  <!-- Rojo deshabilitado -->
+</resources>

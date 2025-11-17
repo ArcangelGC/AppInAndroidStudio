@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    app:cardCornerRadius="14dp"
+    app:cardElevation="6dp"
+    app:cardUseCompatPadding="true"
+    app:cardBackgroundColor="@color/black_chido"
+    app:strokeColor="@color/red_metallic_primary"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp"
+        android:background="@drawable/card_background_dark">
+
+        <!-- Información del usuario -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp"
+            android:gravity="center_vertical">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvNombreUsuario"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Nombre Usuario"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/red_metallic_light"
+                    android:letterSpacing="0.01" />
+
+                <TextView
+                    android:id="@+id/tvEmailUsuario"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="email@ejemplo.com"
+                    android:textSize="13sp"
+                    android:textColor="@color/gray_medium"
+                    android:layout_marginTop="2dp" />
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvTipoUsuario"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tipo"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:background="@drawable/badge_user_type"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="5dp"
+                android:textColor="@color/white_pure"
+                android:letterSpacing="0.02" />
+
+        </LinearLayout>
+
+        <!-- Mascotas del usuario -->
+        <TextView
+            android:id="@+id/tvMascotasTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🐾 MASCOTAS REGISTRADAS"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            android:layout_marginBottom="12dp"
+            android:textColor="@color/red_metallic_primary"
+            android:letterSpacing="0.01"
+            android:textAllCaps="true" />
+
+        <LinearLayout
+            android:id="@+id/layoutMascotas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/mascotas_container_bg"
+            android:padding="8dp">
+
+            <!-- Las mascotas se agregarán dinámicamente aquí -->
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvSinMascotas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🎯 No tiene mascotas registradas"
+            android:textSize="12sp"
+            android:textColor="@color/gray_dark"
+            android:gravity="center"
+            android:padding="12dp"
+            android:background="@drawable/no_mascotas_bg"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

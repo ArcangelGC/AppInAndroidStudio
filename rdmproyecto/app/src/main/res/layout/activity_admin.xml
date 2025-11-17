@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="@color/black_chido">
+
+    <!-- Título Principal -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PANEL DE ADMINISTRACIÓN"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="25dp"
+        android:textColor="@color/white_pure"
+        android:letterSpacing="0.03"
+        android:textAllCaps="true" />
+
+    <!-- Saludo de Bienvenida -->
+    <TextView
+        android:id="@+id/tvBienvenidaAdmin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido Administrador"
+        android:textSize="18sp"
+        android:gravity="center"
+        android:layout_marginBottom="35dp"
+        android:textColor="@color/red_metallic_light"
+        android:textStyle="italic" />
+
+    <!-- Card de Estadísticas -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="25dp"
+        app:cardElevation="8dp"
+        app:cardCornerRadius="16dp"
+        app:cardBackgroundColor="@color/black_chido"
+        app:strokeColor="@color/red_metallic_primary"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/card_background_dark">
+
+            <!-- Título de Estadísticas -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ESTADÍSTICAS DEL SISTEMA"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"
+                android:textColor="@color/red_metallic_primary"
+                android:gravity="center"
+                android:letterSpacing="0.02"
+                android:textAllCaps="true" />
+
+            <!-- Total Usuarios -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="👥 Total Usuarios:"
+                    android:textSize="16sp"
+                    android:textColor="@color/white_pure"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvTotalUsuarios"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Cargando..."
+                    android:textSize="16sp"
+                    android:textColor="@color/red_metallic_light"
+                    android:textStyle="bold"
+                    android:background="@drawable/stats_background"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="6dp" />
+            </LinearLayout>
+
+            <!-- Total Mascotas -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="20px"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="🐾 Total Mascotas:"
+                    android:textSize="16sp"
+                    android:textColor="@color/white_pure"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvTotalMascotas"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Cargando..."
+                    android:textSize="16sp"
+                    android:textColor="@color/red_metallic_light"
+                    android:textStyle="bold"
+                    android:background="@drawable/stats_background"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="6dp" />
+            </LinearLayout>
+
+            <!-- Botón Actualizar -->
+            <Button
+                android:id="@+id/btnActualizarStats"
+                android:layout_width="wrap_content"
+                android:layout_height="45dp"
+                android:text="ACTUALIZAR"
+                android:layout_gravity="end"
+                android:background="@drawable/button_red_metallic"
+                android:textColor="@color/white_pure"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.02"
+                android:paddingHorizontal="20dp" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Card de Usuarios y Mascotas -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        app:cardElevation="8dp"
+        app:cardCornerRadius="16dp"
+        app:cardBackgroundColor="@color/black_chido"
+        app:strokeColor="@color/red_metallic_primary"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="@drawable/card_background_dark">
+
+            <!-- Título de Usuarios y Mascotas -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="USUARIOS Y MASCOTAS"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="20dp"
+                android:textColor="@color/red_metallic_primary"
+                android:gravity="center"
+                android:letterSpacing="0.02"
+                android:textAllCaps="true" />
+
+            <!-- RecyclerView -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewUsuarios"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Progress Bar -->
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:indeterminateTint="@color/red_metallic_primary"
+        android:visibility="gone" />
+
+</LinearLayout>
